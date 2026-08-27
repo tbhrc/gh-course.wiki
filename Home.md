@@ -24,4 +24,4 @@ The Wiki is the reader-friendly navigation and long-form documentation layer.
 
 David is the first student and public case study. His original knowledge, misconceptions, learning progress and assessments are preserved so later students can see the complete learning journey.
 
-[text](url)
+[Open the main GitHub course repository](https://github.com/tbhrc/github-course)
